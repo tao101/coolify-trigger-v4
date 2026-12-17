@@ -33,7 +33,7 @@ You can deploy using either method:
 
 **Option A: Link Repository** (recommended for auto-updates)
 1. Go to Coolify v4 > Projects > New > **Public GitHub**
-2. Enter repository URL: `https://github.com/essamamdani/coolify-trigger-v4.git`
+2. Enter repository URL: `https://github.com/tao101/coolify-trigger-v4.git`
 3. Select "Build" > "docker-compose"
 
 **Option B: Copy-Paste Docker Compose** (no repo link needed)
